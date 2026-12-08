@@ -1,10 +1,10 @@
 # webhookkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Verify webhook signatures in Rust: with a nostd-compatible core. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [webhookkit](https://docs.rs/webhookkit): v?, 
+- [webhookkit](https://docs.rs/webhookkit): v2.2.4, Verify webhook signatures in Rust: with a nostd-compatible core
 
 ## Docs
 
